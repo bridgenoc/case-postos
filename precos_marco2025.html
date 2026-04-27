@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preços Médios Nacionais — Março 2025</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 24px;
+      color: #333;
+      background: #f9f9f9;
+    }
+    header {
+      border-bottom: 3px solid #1A3C6E;
+      padding-bottom: 16px;
+      margin-bottom: 32px;
+    }
+    h1 { color: #1A3C6E; font-size: 22px; margin: 0 0 4px; }
+    .subtitle { color: #666; font-size: 14px; }
+    .source { color: #888; font-size: 12px; margin-top: 4px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    thead tr { background: #1A3C6E; color: #fff; }
+    thead th { padding: 12px 16px; text-align: left; font-size: 13px; font-weight: 600; }
+    tbody tr:nth-child(even) { background: #f4f6fa; }
+    tbody td { padding: 12px 16px; font-size: 14px; border-bottom: 1px solid #e8eef5; }
+    tbody td.produto { font-weight: 600; color: #1A3C6E; }
+    tbody td.preco { font-variant-numeric: tabular-nums; }
+    footer { margin-top: 32px; font-size: 12px; color: #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Preços Médios Nacionais de Combustíveis</h1>
+    <div class="subtitle">Referência: Março de 2025 — Média nacional ao consumidor final</div>
+    <div class="source">Fonte: Simulação para fins educacionais — Bridge &amp; Co. Case Técnico</div>
+  </header>
+
+  <table id="precos">
+    <thead>
+      <tr>
+        <th>produto</th>
+        <th>preco_medio_litro_brl</th>
+        <th>unidade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="produto">Gasolina Comum</td>
+        <td class="preco">6.29</td>
+        <td>litro</td>
+      </tr>
+      <tr>
+        <td class="produto">Etanol</td>
+        <td class="preco">4.11</td>
+        <td>litro</td>
+      </tr>
+      <tr>
+        <td class="produto">Diesel S10</td>
+        <td class="preco">6.54</td>
+        <td>litro</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    Dados fictícios para uso exclusivo no processo seletivo Bridge &amp; Co. — Programa de Estágios 2025.
+  </footer>
+</body>
+</html>
